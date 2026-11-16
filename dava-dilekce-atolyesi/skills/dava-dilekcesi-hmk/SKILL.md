@@ -11,7 +11,7 @@ HMK m.119'un zorunlu unsurlarını eksiksiz taşıyan, vakıa-altlama-talep omur
 ## Soğuk başlangıç (intake)
 - Talep eda mı (para/teslim), tespit mi, inşai mi (boşanma, iptal)?
 - Taraf bilgileri ve TC/vergi numaraları tam mı?
-- Zorunlu arabuluculuk tutanağı/dava şartı eki var mı?
+- Uyuşmazlık dava şartı arabuluculuğa tabi mi (TTK m.5/A, 7036 s.K. m.3, 6502 s.K. m.73/A, 6325 s.K. m.18/B) ve son tutanak eklendi mi (6325 s.K. m.18/A/2)?
 - Faiz başlangıcı ve türü (yasal/avans/ticari) ne olacak?
 
 ## Denetim şeması
@@ -19,7 +19,7 @@ HMK m.119'un zorunlu unsurlarını eksiksiz taşıyan, vakıa-altlama-talep omur
 2. Talep sonucu netliği: İnfaz edilebilir biçimde yazın; alacakta ana para + faiz (başlangıç tarihi ve oranı TBK m.88/120 veya 3095 s.K.) + yargılama gideri + vekâlet ücreti. Belirsiz alacak davası ise HMK m.107 dayanağını ve fazlaya ilişkin hakkı belirtin.
 3. Harç ve gider: Nispi/maktu harç değere göre; eksik harç dava şartı niteliğinde tamamlanır.
 4. Delil bağlama: HMK m.194 somutlaştırma yükü; her delili ilgili vakıaya bağlayın. Senetle ispat sınırı (m.200) aşılıyorsa tanık caiz değildir, dikkat edin.
-5. Dava şartları kontrolü (m.114): arabuluculuk, görev, yetki, hukuki yarar. Ara sonuç: unsurlar tamsa taslak, avukatın son incelemesine ve imzasına hazırdır; değilse `[doldurulacak]` yer tutucuları ve eksik listesi.
+5. Dava şartları kontrolü (m.114): arabuluculuk, görev, yetki, hukuki yarar. Arabuluculuk şartı için yukarıdaki maddelerden ilgili olanı okuyun; kanunun tamamını getirmeye gerek yoktur. Ara sonuç: unsurlar tamsa taslak, avukatın son incelemesine ve imzasına hazırdır; değilse `[doldurulacak]` yer tutucuları ve eksik listesi.
 
 ## Çıktı modülleri
 - Tam dava dilekçesi taslağı (m.119 başlıklı)
